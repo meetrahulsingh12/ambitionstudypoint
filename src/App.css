@@ -932,6 +932,92 @@ body {
     grid-template-columns: 1fr;
   }
 
+  /* Mobile Alignment & Layout Fixes */
+
+  /* 1. Saari section headings (Wall of Fame, How We Teach Differently, Pick Your Batch) center mein */
+  .section-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .section-top h2,
+  .eyebrow,
+  .section-note {
+    text-align: center;
+    width: 100%;
+  }
+
+  .filter-pills {
+    justify-content: center;
+  }
+
+  /* 2. Dark Demo Booking Box aur uske andar ke items proper center & equal padding mein */
+  .booking-box {
+    grid-template-columns: 1fr;
+    padding: 24px 18px;
+    gap: 24px;
+  }
+
+  .booking-left {
+    text-align: center;
+  }
+
+  .booking-left h2,
+  .booking-left > p {
+    text-align: center;
+  }
+
+  .quick-cards {
+    width: 100%;
+  }
+
+  .q-item {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    padding: 14px 12px;
+  }
+
+  .yt-badge-pill {
+    justify-content: center;
+  }
+
+  .modern-form {
+    width: 100%;
+    padding: 22px 16px;
+    text-align: left;
+  }
+
+  .modern-form h3 {
+    text-align: center;
+  }
+
+  .input-group label {
+    text-align: left;
+  }
+
+  .input-group input,
+  .input-group select {
+    width: 100%;
+  }
+
+  /* 3. "NEXT YOU" card ko mobile par full width dena taaki akela left mein na latke */
+  .toppers-bento {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .next-you-card {
+    grid-column: span 2;
+    align-items: center;
+    text-align: center;
+  }
+
+  .next-you-card .badge-dark {
+    align-self: center;
+  }
+
+
   .toppers-bento {
     grid-template-columns: repeat(2, 1fr);
   }
